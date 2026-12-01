@@ -1,4 +1,4 @@
-# PUP Learning Management System – HCI Prototype (Revision 2)
+# PUP Learning Management System – HCI Prototype
 
 A working, responsive prototype of the PUP Main Campus LMS, built from our Figma screens with plain **HTML, CSS and vanilla JavaScript** (no frameworks, no build step, no backend).
 
