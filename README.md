@@ -36,7 +36,7 @@ To start the demo over, open `index.html?reset=1`, or use **☰ → Account sett
 5b. **⋮ menu** on each My courses card: *Course overview* or *Unenroll from course* (with confirmation).
 6. **Course workspace**: a collapsible **Course contents** sidebar (a drawer on mobile), collapsible weekly sections, lessons, activities, and assessments.
 7. **Lessons**: select **Mark as done**. Progress updates in the sidebar, overview, My courses, Home and Dashboard.
-8. **Programming exercise 4**: **Add or upload file** (PDF/DOC/DOCX, maximum 25 MB) → replace or remove it → **Turn in** → confirm → **Submitted** (with **Unsubmit** available before the due date). Private comments are also available.
+8. **Submit Reading Reflection**: **Add or upload file** (PDF/DOC/DOCX, maximum 25 MB) → replace or remove it → **Turn in** → confirm → **Submitted** (with **Unsubmit** available before the due date). Private comments are also available.
 9. **Enroll in a course** (My courses → *+ Enroll in a course*): choose **Computer Science (BSCS)**, then a section (**BSCS 3-4** or **BSCS 3-3**). Open a course you are not enrolled in and enter the key **`PUP-2026`**.
 
 ## What changed in this revision
