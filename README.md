@@ -2,6 +2,14 @@
 
 A working, responsive prototype of the PUP Main Campus LMS, built from our Figma screens with plain **HTML, CSS and vanilla JavaScript** (no frameworks, no build step, no backend).
 
+## Disclaimer
+
+This project is an academic prototype developed solely for educational purposes as part of a Human-Computer Interaction (HCI) course. It is an independent student project and is **not an official website, system, or product of the Polytechnic University of the Philippines (PUP)**.
+
+It is not affiliated with, endorsed by, sponsored by, or officially maintained by PUP. The design, features, workflows, course information, and sample data are created for demonstration purposes and do not necessarily reflect the institution's actual systems, policies, services, or curriculum.
+
+Any institutional names, branding, or logos used are for academic demonstration and identification purposes only. This prototype should not be used for actual university transactions or the submission of official academic requirements.
+
 ## How to run
 **Easiest:** double-click `index.html` (Chrome, Edge, Firefox, Safari).
 **Local server (optional):** in this folder run `python3 -m http.server 8000`, then open http://localhost:8000
