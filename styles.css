@@ -914,3 +914,36 @@ a.step:hover b { color: var(--maroon); }
 .selected__top { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
 #en-already { display: grid; gap: 14px; }
 #en-already[hidden] { display: none !important; }
+
+
+/* =========================================================
+   PHOTO BACKGROUNDS (campus selection + login)
+   The photo sits behind the content and is faded with opacity and a
+   bottom fade-out. To make it stronger or weaker, change the opacity values.
+   Photos live in assets/images/ – replace the files to change them.
+   ========================================================= */
+.campus, .login { position: relative; isolation: isolate; overflow: hidden; }
+.campus::before, .login::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background-repeat: no-repeat; background-size: cover;
+}
+/* 1st page: red building, faded */
+.campus::before {
+  background-image: url("assets/images/pup-main-building.jpg");
+  background-position: center 35%;
+  opacity: .16;
+  -webkit-mask-image: linear-gradient(to bottom, #000 45%, transparent 100%);
+          mask-image: linear-gradient(to bottom, #000 45%, transparent 100%);
+}
+/* Login: PUP pillars */
+.login::before {
+  background-image: url("assets/images/pup-pillars.jpg");
+  background-position: center 30%;
+  opacity: .30;
+}
+:root[data-theme="dark"] .campus::before { opacity: .14; }
+:root[data-theme="dark"] .login::before { opacity: .18; }
+@media (max-width: 680px) {
+  .campus::before { background-position: 35% 20%; opacity: .15; }
+  .login::before { background-position: 50% 20%; }
+}

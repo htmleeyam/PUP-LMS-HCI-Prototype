@@ -1,14 +1,6 @@
-# PUP Learning Management System – HCI Prototype
+# PUP Learning Management System – HCI Prototype (Revision 2)
 
 A working, responsive prototype of the PUP Main Campus LMS, built from our Figma screens with plain **HTML, CSS and vanilla JavaScript** (no frameworks, no build step, no backend).
-
-## Disclaimer
-
-This project is an academic prototype developed solely for educational purposes as part of a Human-Computer Interaction (HCI) course. It is an independent student project and is **not an official website, system, or product of the Polytechnic University of the Philippines (PUP)**.
-
-It is not affiliated with, endorsed by, sponsored by, or officially maintained by PUP. The design, features, workflows, course information, and sample data are created for demonstration purposes and do not necessarily reflect the institution's actual systems, policies, services, or curriculum.
-
-Any institutional names, branding, or logos used are for academic demonstration and identification purposes only. This prototype should not be used for actual university transactions or the submission of official academic requirements.
 
 ## How to run
 **Easiest:** double-click `index.html` (Chrome, Edge, Firefox, Safari).
@@ -36,7 +28,7 @@ To start the demo over, open `index.html?reset=1`, or use **☰ → Account sett
 5b. **⋮ menu** on each My courses card: *Course overview* or *Unenroll from course* (with confirmation).
 6. **Course workspace**: a collapsible **Course contents** sidebar (a drawer on mobile), collapsible weekly sections, lessons, activities, and assessments.
 7. **Lessons**: select **Mark as done**. Progress updates in the sidebar, overview, My courses, Home and Dashboard.
-8. **Submit Reading Reflection**: **Add or upload file** (PDF/DOC/DOCX, maximum 25 MB) → replace or remove it → **Turn in** → confirm → **Submitted** (with **Unsubmit** available before the due date). Private comments are also available.
+8. **Programming exercise 4**: **Add or upload file** (PDF/DOC/DOCX, maximum 25 MB) → replace or remove it → **Turn in** → confirm → **Submitted** (with **Unsubmit** available before the due date). Private comments are also available.
 9. **Enroll in a course** (My courses → *+ Enroll in a course*): choose **Computer Science (BSCS)**, then a section (**BSCS 3-4** or **BSCS 3-3**). Open a course you are not enrolled in and enter the key **`PUP-2026`**.
 
 ## What changed in this revision
@@ -95,3 +87,9 @@ Example: Computer Programming 2 starts at 65%. Completing its 3 lessons and Prog
 - Saved in the browser (`localStorage` key `pup-lms-demo-v1`): campus, login, enrollments, lesson completion, submissions, private comments, notification read status, and the last opened course. Data saved by the previous version is upgraded automatically.
 - Lesson text is short sample content written for the prototype, labelled as such on each lesson.
 - Not designed, so they show a small notice (toast): PUP Campuses, Forgot password, Create account, Help/Privacy links, video tutorials, and taking quizzes.
+
+
+## Photo backgrounds
+- `assets/images/pup-main-building.jpg` – faded background of the first page (campus selection).
+- `assets/images/pup-pillars.jpg` – faded background of the Login page.
+To change how strong they look, edit the `opacity` values in the "PHOTO BACKGROUNDS" section at the bottom of `styles.css`. To swap a photo, replace the file (keep the name) or change the `url(...)` there.
